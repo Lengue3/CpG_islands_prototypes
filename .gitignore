@@ -1,0 +1,7 @@
+*
+!*/
+!/.gitignore
+!**/Scripts/**
+__pycache__/
+Results/
+Output/
